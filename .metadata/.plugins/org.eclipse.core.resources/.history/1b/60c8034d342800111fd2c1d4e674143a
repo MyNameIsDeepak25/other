@@ -1,0 +1,5 @@
+package com.deep.basic;
+
+public enum Day {
+
+}

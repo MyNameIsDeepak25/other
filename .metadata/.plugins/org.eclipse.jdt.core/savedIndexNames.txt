@@ -1,0 +1,4 @@
+INDEX VERSION 1.131+C:\Users\Expert\Desktop\Enum\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+943857858.index
+1136505628.index

@@ -1,0 +1,11 @@
+package com.loopOrdinal;
+
+public class Tester2 {
+ 
+	public static void main(String[] args) {
+		for (Level l1 : Level.values()) {
+			System.out.println(l1 + "->"+ l1.ordinal());
+			
+		}
+	}
+}

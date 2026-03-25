@@ -1,0 +1,5 @@
+package com.constructorEnum;
+
+public enum Status {
+
+}
